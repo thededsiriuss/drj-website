@@ -27,7 +27,7 @@ export const treatments: Treatment[] = [
     heroImage:
       "https://images.unsplash.com/photo-1628595351029-c2bf17511435?w=1600&auto=format&fit=crop&q=80",
     overview:
-      "Chronic Kidney Disease (CKD) affects millions in India — often silently, until the damage is advanced. Conventional medicine offers management. At Dr. Joshi's clinic, we offer reversal. Through a combination of Ayurvedic herbs, Panchkarma therapies, and deep dietary correction, we address the biological roots of kidney deterioration and measurably reduce creatinine, urea, and proteinuria.",
+      "Chronic Kidney Disease (CKD) affects millions in India  -  often silently, until the damage is advanced. Conventional medicine offers management. At Dr. Joshi's clinic, we offer reversal. Through a combination of Ayurvedic herbs, Panchkarma therapies, and deep dietary correction, we address the biological roots of kidney deterioration and measurably reduce creatinine, urea, and proteinuria.",
     symptoms: [
       "Elevated creatinine or urea levels",
       "Protein in urine (proteinuria)",
@@ -38,7 +38,7 @@ export const treatments: Treatment[] = [
       "Anaemia related to CKD",
     ],
     philosophy:
-      "The kidneys are not isolated organs. They are the final filtration point of a system that has already been burdened by poor diet, chronic inflammation, and metabolic dysfunction. We treat the entire system — not just the creatinine number.",
+      "The kidneys are not isolated organs. They are the final filtration point of a system that has already been burdened by poor diet, chronic inflammation, and metabolic dysfunction. We treat the entire system  -  not just the creatinine number.",
     process: [
       {
         step: "01",
@@ -71,7 +71,7 @@ export const treatments: Treatment[] = [
     ],
     testimonial: {
       quote:
-        "After 6 years of rising creatinine and dialysis fear, 3 months of treatment later — my creatinine is back to 1.4. I can live normally again.",
+        "After 6 years of rising creatinine and dialysis fear, 3 months of treatment later  -  my creatinine is back to 1.4. I can live normally again.",
       name: "Sanjay D.",
       location: "Mumbai",
       condition: "CKD Stage 3",
@@ -104,7 +104,7 @@ export const treatments: Treatment[] = [
     heroImage:
       "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&auto=format&fit=crop&q=80",
     overview:
-      "Cancer treatment in modern medicine is powerful — but often devastating to the body's broader systems. Ayurvedic integrative support works alongside oncology to reduce side effects, strengthen the immune system, and support the body's own recovery capacity. We do not replace cancer treatment. We make the body stronger to endure and recover from it.",
+      "Cancer treatment in modern medicine is powerful  -  but often devastating to the body's broader systems. Ayurvedic integrative support works alongside oncology to reduce side effects, strengthen the immune system, and support the body's own recovery capacity. We do not replace cancer treatment. We make the body stronger to endure and recover from it.",
     symptoms: [
       "Fatigue from chemotherapy or radiation",
       "Reduced immunity and infection risk",
@@ -114,7 +114,7 @@ export const treatments: Treatment[] = [
       "Emotional and mental exhaustion",
     ],
     philosophy:
-      "Ayurveda understands cancer as a failure of the body's natural regulatory intelligence — Ojas. Our role is to restore that intelligence: cleanse the accumulated toxins, fortify the immune system, and create an internal environment where healing is possible.",
+      "Ayurveda understands cancer as a failure of the body's natural regulatory intelligence  -  Ojas. Our role is to restore that intelligence: cleanse the accumulated toxins, fortify the immune system, and create an internal environment where healing is possible.",
     process: [
       {
         step: "01",
@@ -162,7 +162,7 @@ export const treatments: Treatment[] = [
       },
       {
         q: "Can Ayurveda cure cancer?",
-        a: "Ayurveda does not claim to cure cancer. Our role is integrative support — improving quality of life, reducing side effects, and supporting recovery. We work alongside your oncology team.",
+        a: "Ayurveda does not claim to cure cancer. Our role is integrative support  -  improving quality of life, reducing side effects, and supporting recovery. We work alongside your oncology team.",
       },
       {
         q: "What types of cancer do you support?",
@@ -179,7 +179,7 @@ export const treatments: Treatment[] = [
     heroImage:
       "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1600&auto=format&fit=crop&q=80",
     overview:
-      "Type 2 diabetes is a metabolic disease — not an insulin deficiency. It is a failure of cellular insulin response, driven by chronic inflammation, dietary abuse, and lifestyle imbalance. Ayurveda has understood this for centuries. Through targeted herbs, strict dietary correction, and lifestyle realignment, we reverse insulin resistance at the cellular level.",
+      "Type 2 diabetes is a metabolic disease  -  not an insulin deficiency. It is a failure of cellular insulin response, driven by chronic inflammation, dietary abuse, and lifestyle imbalance. Ayurveda has understood this for centuries. Through targeted herbs, strict dietary correction, and lifestyle realignment, we reverse insulin resistance at the cellular level.",
     symptoms: [
       "High fasting or post-prandial blood sugar",
       "Elevated HbA1c",
@@ -189,7 +189,7 @@ export const treatments: Treatment[] = [
       "Tingling in hands or feet (neuropathy)",
     ],
     philosophy:
-      "Diabetes in Ayurveda is called Prameha — a disease of excess. The solution is reduction: of ama (metabolic toxins), of excess Kapha, and of the dietary and lifestyle habits that created the condition. We address the cause, not the consequence.",
+      "Diabetes in Ayurveda is called Prameha  -  a disease of excess. The solution is reduction: of ama (metabolic toxins), of excess Kapha, and of the dietary and lifestyle habits that created the condition. We address the cause, not the consequence.",
     process: [
       {
         step: "01",
@@ -199,7 +199,7 @@ export const treatments: Treatment[] = [
       {
         step: "02",
         title: "Herbal Protocol",
-        desc: "Clinically validated herbs: Vijaysar, Gurmar, Karela, Methi — in precise formulations to restore insulin sensitivity.",
+        desc: "Clinically validated herbs: Vijaysar, Gurmar, Karela, Methi  -  in precise formulations to restore insulin sensitivity.",
       },
       {
         step: "03",
@@ -247,7 +247,7 @@ export const treatments: Treatment[] = [
     heroImage:
       "https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=1600&auto=format&fit=crop&q=80",
     overview:
-      "Arthritis, spondylitis, and chronic back pain are conditions of systemic inflammation — not just local joint damage. Ayurveda targets the root inflammatory cascade, reduces pain without steroids, and restores joint mobility through Panchkarma therapies designed specifically for Vata-dominant musculoskeletal disorders.",
+      "Arthritis, spondylitis, and chronic back pain are conditions of systemic inflammation  -  not just local joint damage. Ayurveda targets the root inflammatory cascade, reduces pain without steroids, and restores joint mobility through Panchkarma therapies designed specifically for Vata-dominant musculoskeletal disorders.",
     symptoms: [
       "Chronic joint pain or stiffness",
       "Morning stiffness lasting over 30 minutes",
@@ -257,7 +257,7 @@ export const treatments: Treatment[] = [
       "Cervical or lumbar spondylitis",
     ],
     philosophy:
-      "In Ayurveda, most joint disorders are Vata diseases — aggravated Vata lodging in the joints and spine. The solution is Vata pacification: through oils, Panchkarma, herbs, and dietary correction. Not suppression with NSAIDs, but genuine inflammatory resolution.",
+      "In Ayurveda, most joint disorders are Vata diseases  -  aggravated Vata lodging in the joints and spine. The solution is Vata pacification: through oils, Panchkarma, herbs, and dietary correction. Not suppression with NSAIDs, but genuine inflammatory resolution.",
     process: [
       {
         step: "01",
@@ -267,17 +267,17 @@ export const treatments: Treatment[] = [
       {
         step: "02",
         title: "Abhyanga + Pinda Sweda",
-        desc: "Medicated oil massage followed by herbal bolus heat therapy — reduces inflammation and lubricates joints.",
+        desc: "Medicated oil massage followed by herbal bolus heat therapy  -  reduces inflammation and lubricates joints.",
       },
       {
         step: "03",
         title: "Herbal Anti-inflammatories",
-        desc: "Boswellia, Shallaki, Guggulu formulations — clinically validated for joint inflammation reduction.",
+        desc: "Boswellia, Shallaki, Guggulu formulations  -  clinically validated for joint inflammation reduction.",
       },
       {
         step: "04",
         title: "Basti Therapy",
-        desc: "Medicated enemas — the most powerful treatment for Vata disorders according to Ayurvedic classical texts.",
+        desc: "Medicated enemas  -  the most powerful treatment for Vata disorders according to Ayurvedic classical texts.",
       },
     ],
     outcomes: [
@@ -303,7 +303,7 @@ export const treatments: Treatment[] = [
       },
       {
         q: "Can this treat both arthritis and back pain?",
-        a: "Yes. Our protocols are adapted to the specific condition — Osteoarthritis, Rheumatoid Arthritis, Ankylosing Spondylitis, Spondylolisthesis, or simple chronic back pain.",
+        a: "Yes. Our protocols are adapted to the specific condition  -  Osteoarthritis, Rheumatoid Arthritis, Ankylosing Spondylitis, Spondylolisthesis, or simple chronic back pain.",
       },
     ],
   },
@@ -315,7 +315,7 @@ export const treatments: Treatment[] = [
     heroImage:
       "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1600&auto=format&fit=crop&q=80",
     overview:
-      "Chronic low immunity, recurrent infections, autoimmune conditions, and post-viral fatigue all share a common root: compromised Ojas — the essential vitality that Ayurveda identifies as the seat of immunity. Rasayana therapy is the Ayurvedic science of immune restoration. It rebuilds Ojas at the cellular level.",
+      "Chronic low immunity, recurrent infections, autoimmune conditions, and post-viral fatigue all share a common root: compromised Ojas  -  the essential vitality that Ayurveda identifies as the seat of immunity. Rasayana therapy is the Ayurvedic science of immune restoration. It rebuilds Ojas at the cellular level.",
     symptoms: [
       "Recurrent infections (viral, bacterial, fungal)",
       "Slow recovery from illness",
@@ -325,7 +325,7 @@ export const treatments: Treatment[] = [
       "Frequent allergies",
     ],
     philosophy:
-      "Immunity in Ayurveda is not a number — it is Ojas: the refined essence of nutrition, digestion, and lifestyle. When Ojas is depleted, infections recur. When it is restored, the body defends itself with precision. Our protocols rebuild this foundation.",
+      "Immunity in Ayurveda is not a number  -  it is Ojas: the refined essence of nutrition, digestion, and lifestyle. When Ojas is depleted, infections recur. When it is restored, the body defends itself with precision. Our protocols rebuild this foundation.",
     process: [
       {
         step: "01",
@@ -335,7 +335,7 @@ export const treatments: Treatment[] = [
       {
         step: "02",
         title: "Rasayana Protocol",
-        desc: "Ashwagandha, Shatavari, Amalaki, Guduchi — classical Rasayana formulations adapted to your constitution.",
+        desc: "Ashwagandha, Shatavari, Amalaki, Guduchi  -  classical Rasayana formulations adapted to your constitution.",
       },
       {
         step: "03",
@@ -345,7 +345,7 @@ export const treatments: Treatment[] = [
       {
         step: "04",
         title: "Lifestyle Calibration",
-        desc: "Sleep, diet, daily rhythm — all calibrated to maximise Ojas production and immune resilience.",
+        desc: "Sleep, diet, daily rhythm  -  all calibrated to maximise Ojas production and immune resilience.",
       },
     ],
     outcomes: [
@@ -363,7 +363,7 @@ export const treatments: Treatment[] = [
     faqs: [
       {
         q: "What is Rasayana therapy?",
-        a: "Rasayana is one of the eight branches of classical Ayurveda — the science of rejuvenation and immunity building. It uses specific herbs, lifestyle protocols, and dietary guidelines to rebuild Ojas.",
+        a: "Rasayana is one of the eight branches of classical Ayurveda  -  the science of rejuvenation and immunity building. It uses specific herbs, lifestyle protocols, and dietary guidelines to rebuild Ojas.",
       },
       {
         q: "How long does immunity restoration take?",
@@ -384,7 +384,7 @@ export const treatments: Treatment[] = [
     heroImage:
       "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1600&auto=format&fit=crop&q=80",
     overview:
-      "Panchkarma is the crown jewel of Ayurvedic medicine — a systematic five-pronged detoxification that clears accumulated toxins (ama) from every tissue of the body. Unlike symptomatic detox programmes, Panchkarma works at the cellular level. It resets digestion, metabolism, immunity, and mental clarity simultaneously.",
+      "Panchkarma is the crown jewel of Ayurvedic medicine  -  a systematic five-pronged detoxification that clears accumulated toxins (ama) from every tissue of the body. Unlike symptomatic detox programmes, Panchkarma works at the cellular level. It resets digestion, metabolism, immunity, and mental clarity simultaneously.",
     symptoms: [
       "Chronic fatigue and sluggishness",
       "Digestive issues and bloating",
@@ -394,7 +394,7 @@ export const treatments: Treatment[] = [
       "Joint stiffness and body ache",
     ],
     philosophy:
-      "Disease begins when ama (undigested metabolic waste) accumulates and blocks the channels of the body. Panchkarma systematically removes this accumulation — restoring the clarity and function of every system. It is the most powerful preventive and therapeutic tool in Ayurveda.",
+      "Disease begins when ama (undigested metabolic waste) accumulates and blocks the channels of the body. Panchkarma systematically removes this accumulation  -  restoring the clarity and function of every system. It is the most powerful preventive and therapeutic tool in Ayurveda.",
     process: [
       {
         step: "01",
@@ -404,17 +404,17 @@ export const treatments: Treatment[] = [
       {
         step: "02",
         title: "Vamana",
-        desc: "Therapeutic emesis — for Kapha-dominant conditions and upper respiratory clearing.",
+        desc: "Therapeutic emesis  -  for Kapha-dominant conditions and upper respiratory clearing.",
       },
       {
         step: "03",
         title: "Virechana",
-        desc: "Therapeutic purgation — the primary treatment for Pitta disorders, liver conditions, and metabolic toxins.",
+        desc: "Therapeutic purgation  -  the primary treatment for Pitta disorders, liver conditions, and metabolic toxins.",
       },
       {
         step: "04",
         title: "Basti",
-        desc: "Medicated enemas — the most powerful treatment for Vata disorders. The king of Panchkarma therapies.",
+        desc: "Medicated enemas  -  the most powerful treatment for Vata disorders. The king of Panchkarma therapies.",
       },
     ],
     outcomes: [
@@ -439,7 +439,7 @@ export const treatments: Treatment[] = [
       },
       {
         q: "Is Panchkarma safe?",
-        a: "Yes — when administered by qualified practitioners with proper pre-assessment. We assess every patient before prescribing which therapies are appropriate for their constitution and current health status.",
+        a: "Yes  -  when administered by qualified practitioners with proper pre-assessment. We assess every patient before prescribing which therapies are appropriate for their constitution and current health status.",
       },
       {
         q: "Can I do Panchkarma alongside other treatments?",

@@ -28,7 +28,7 @@ const treatments = [
   {
     slug: "cancer-care",
     title: "Ayurvedic Cancer Support",
-    desc: "Integrative Rasayana therapy alongside modern oncology — natural cancer support in Mumbai.",
+    desc: "Integrative Rasayana therapy alongside modern oncology  -  natural cancer support in Mumbai.",
     image: "/cancer-treatment.jpg",
   },
 ];
@@ -83,7 +83,7 @@ export default function TreatmentsSlider() {
           </h2>
 
           <p className="mt-6 text-white/60 text-[16px] leading-relaxed max-w-lg">
-            Every patient receives a personalised Ayurvedic protocol — clinically designed for measurable recovery in kidney disease, diabetes, cancer, and chronic conditions. Not temporary relief.
+            Every patient receives a personalised Ayurvedic protocol  -  clinically designed for measurable recovery in kidney disease, diabetes, cancer, and chronic conditions. Not temporary relief.
           </p>
         </div>
 

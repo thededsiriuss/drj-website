@@ -61,7 +61,7 @@ export default function ScopeOfCare() {
             {/* Paragraph */}
             <p className="text-gray-600 text-[17px] leading-relaxed mb-12">
               Each treatment is designed from clinical diagnosis, your medical
-              history, and the specific pathology of your condition — not a
+              history, and the specific pathology of your condition  -  not a
               generic Ayurvedic template.
             </p>
 

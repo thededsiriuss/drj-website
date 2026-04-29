@@ -52,7 +52,7 @@ export default function FinalCTA() {
             </motion.h2>
 
             <p className="mt-6 text-gray-600 text-[16px] leading-relaxed max-w-md">
-              If you or a loved one is dealing with kidney disease, diabetes, or a chronic condition that conventional medicine hasn't resolved — speak with Dr. Joshi. Get a personalised Ayurvedic protocol built around your reports and your body.
+              If you or a loved one is dealing with kidney disease, diabetes, or a chronic condition that conventional medicine hasn't resolved  -  speak with Dr. Joshi. Get a personalised Ayurvedic protocol built around your reports and your body.
             </p>
 
             {/* TRUST */}

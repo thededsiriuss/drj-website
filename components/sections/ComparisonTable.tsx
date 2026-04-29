@@ -43,7 +43,7 @@ export default function ComparisonSection() {
           </h2>
 
           <p className="text-gray-500 mt-6 max-w-2xl mx-auto">
-            Most allopathic treatments manage symptoms. Dr. Joshi's Ayurvedic treatment in Mumbai focuses on eliminating the root cause — for long-term healing, not lifetime dependency.
+            Most allopathic treatments manage symptoms. Dr. Joshi's Ayurvedic treatment in Mumbai focuses on eliminating the root cause  -  for long-term healing, not lifetime dependency.
           </p>
         </div>
 
@@ -127,7 +127,7 @@ export default function ComparisonSection() {
         {/* CTA */}
         <div className="mt-16 text-center">
           <p className="text-gray-500 mb-6 text-lg">
-            Experience the difference — personalised Ayurvedic treatment at Dr. Joshi's Holistic Multispeciality Clinic
+            Experience the difference  -  personalised Ayurvedic treatment at Dr. Joshi's Holistic Multispeciality Clinic
           </p>
 
           <a

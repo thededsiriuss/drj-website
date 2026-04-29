@@ -98,11 +98,11 @@ export default function Philosophy() {
             viewport={{ once: true }}
           >
             <p>
-              Most chronic diseases today are treated as conditions to manage for life. Dr. Vyankatesh Joshi's approach challenges that belief — and has been doing so since 2004.
+              Most chronic diseases today are treated as conditions to manage for life. Dr. Vyankatesh Joshi's approach challenges that belief  -  and has been doing so since 2004.
             </p>
 
             <p>
-              Kidney disease, CKD, diabetes, autoimmune disorders, and cancer support — each has a root cause. When addressed correctly with personalised Ayurvedic treatment, the body begins to restore balance naturally.
+              Kidney disease, CKD, diabetes, autoimmune disorders, and cancer support  -  each has a root cause. When addressed correctly with personalised Ayurvedic treatment, the body begins to restore balance naturally.
             </p>
 
             {/* HIGHLIGHT QUOTE */}
@@ -114,7 +114,7 @@ export default function Philosophy() {
               border-l-2 border-[#8BC34A]
               pl-5
             ">
-              "The best part about Ayurveda is that it treats and nourishes our bodies holistically while causing no side effects." — Dr. Vyankatesh Joshi
+              "The best part about Ayurveda is that it treats and nourishes our bodies holistically while causing no side effects."  -  Dr. Vyankatesh Joshi
             </p>
           </motion.div>
 

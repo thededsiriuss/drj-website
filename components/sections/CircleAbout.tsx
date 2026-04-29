@@ -74,7 +74,7 @@ export default function AboutSection() {
 
               {/* Paragraph */}
               <p className="mt-6 text-[#5f6470] leading-relaxed text-[17px]">
-                With over 35 years of clinical experience, Dr. Vyankatesh Joshi’s approach to Ayurveda goes beyond symptom management — focusing on restoring balance, strengthening the body, and enabling long-term recovery through personalised protocols at our Holistic Multispeciality Clinic across Mumbai, Pune, Nashik, and Thane.
+                With over 35 years of clinical experience, Dr. Vyankatesh Joshi’s approach to Ayurveda goes beyond symptom management  -  focusing on restoring balance, strengthening the body, and enabling long-term recovery through personalised protocols at our Holistic Multispeciality Clinic across Mumbai, Pune, Nashik, and Thane.
               </p>
 
               {/* PREMIUM DIVIDER */}

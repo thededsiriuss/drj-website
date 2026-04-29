@@ -3,7 +3,7 @@ import Hero from "@/components/sections/Hero";
 
 export const metadata: Metadata = {
   title: "Dr. Joshi's Holistic Multispeciality Clinic | Ayurvedic Treatment in Mumbai",
-  description: "Dr. Vyankatesh Joshi offers evidence-based Ayurvedic treatment in Mumbai for kidney disease (CKD), diabetes, cancer support, arthritis, and chronic conditions. 35+ years experience. 5 branches — Dadar, Borivali, Thane, Nashik, Pune. Book a consultation today.",
+  description: "Dr. Vyankatesh Joshi offers evidence-based Ayurvedic treatment in Mumbai for kidney disease (CKD), diabetes, cancer support, arthritis, and chronic conditions. 35+ years experience. 5 branches  -  Dadar, Borivali, Thane, Nashik, Pune. Book a consultation today.",
   keywords: [
     "Ayurvedic treatment Mumbai",
     "Ayurvedic kidney treatment Mumbai",

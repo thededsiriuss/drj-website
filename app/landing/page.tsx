@@ -140,11 +140,11 @@ const T = {
   ink: "#1A1A1A",
   muted: "#666666",
   border: "#E2E2E2",
-  // Headings — Azeret Mono
+  // Headings  -  Azeret Mono
   heading: "var(--font-azeret), 'Courier New', monospace",
-  // Subtext / body — Real Head Pro (self-hosted; falls back to Helvetica Neue)
+  // Subtext / body  -  Real Head Pro (self-hosted; falls back to Helvetica Neue)
   body: "'Real Head Pro', 'Helvetica Neue', Arial, sans-serif",
-  // Button labels — IBM Plex Mono
+  // Button labels  -  IBM Plex Mono
   button: "var(--font-ibm-mono), 'Courier New', monospace",
   // Legacy aliases (used by existing sections, do not remove)
   inter: "var(--font-inter), system-ui, sans-serif",
@@ -231,7 +231,7 @@ function Hero() {
       <div className="relative z-10 w-full max-w-7xl mx-auto px-8 lg:px-16" style={{ paddingTop: "calc(80px + 100px)", paddingBottom: "100px" }}>
         <div className="grid lg:grid-cols-2 gap-16 items-center">
 
-          {/* LEFT — headline + feature rows */}
+          {/* LEFT  -  headline + feature rows */}
           <div>
             <motion.div
               className="inline-flex items-center gap-2 mb-8"
@@ -322,7 +322,7 @@ function Hero() {
             </div>
           </div>
 
-          {/* RIGHT — body + CTAs + credentials */}
+          {/* RIGHT  -  body + CTAs + credentials */}
           <motion.div
             className="flex flex-col items-start gap-6 lg:pl-4"
             initial={{ opacity: 0, y: 24 }}
@@ -442,7 +442,7 @@ function Welcome() {
         padding: "120px 0",
       }}
     >
-      {/* Circle backdrop — centered behind content */}
+      {/* Circle backdrop  -  centered behind content */}
       <div
         className="hidden lg:block"
         style={{
@@ -573,7 +573,7 @@ function Welcome() {
         </svg>
       </div>
 
-      {/* Center content — no box, just text */}
+      {/* Center content  -  no box, just text */}
       <div
         style={{
           position: "relative",
@@ -772,7 +772,7 @@ function Conditions() {
           </p>
         </div>
 
-        {/* 4-col image-top cards — Oralic double-frame card pattern */}
+        {/* 4-col image-top cards  -  Oralic double-frame card pattern */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {conditions.map((c, i) => (
             <motion.div
@@ -791,7 +791,7 @@ function Conditions() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.55, delay: i * 0.08 }}
             >
-              {/* Image — own frame within card */}
+              {/* Image  -  own frame within card */}
               <div
                 style={{
                   position: "relative",
@@ -809,7 +809,7 @@ function Conditions() {
                 />
               </div>
 
-              {/* Text — own frame within card */}
+              {/* Text  -  own frame within card */}
               <div
                 style={{
                   border: `1px solid ${T.border}`,
@@ -893,7 +893,7 @@ function Conditions() {
 }
 
 // ──────────────────────────────────────────────────────────────────────────────
-// SCOPE — 50/50 checklist section (Oralic "Our Scope" pattern)
+// SCOPE  -  50/50 checklist section (Oralic "Our Scope" pattern)
 // ──────────────────────────────────────────────────────────────────────────────
 
 function Scope() {
@@ -1020,7 +1020,7 @@ function Scope() {
 }
 
 // ──────────────────────────────────────────────────────────────────────────────
-// PHILOSOPHY — full-dark section (Oralic "Precision care" pattern)
+// PHILOSOPHY  -  full-dark section (Oralic "Precision care" pattern)
 // ──────────────────────────────────────────────────────────────────────────────
 
 function Philosophy() {
@@ -1135,7 +1135,7 @@ function Philosophy() {
 }
 
 // ──────────────────────────────────────────────────────────────────────────────
-// TESTIMONIALS — "Trusted X. Shared Experiences." (Oralic pattern)
+// TESTIMONIALS  -  "Trusted X. Shared Experiences." (Oralic pattern)
 // ──────────────────────────────────────────────────────────────────────────────
 
 function Testimonials() {
@@ -1222,7 +1222,7 @@ function Testimonials() {
                 {t.tag}
               </div>
 
-              {/* Opening quote — Oralic uses large `"` */}
+              {/* Opening quote  -  Oralic uses large `"` */}
               <p
                 style={{
                   fontFamily: T.serif,
@@ -1250,7 +1250,7 @@ function Testimonials() {
                 {t.quote}
               </p>
 
-              {/* Author — avatar + name + role + location */}
+              {/* Author  -  avatar + name + role + location */}
               <div
                 style={{
                   borderTop: `1px solid ${T.border}`,

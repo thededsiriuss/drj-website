@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 const faqs = [
   {
     q: "Can Ayurvedic treatment reduce creatinine levels in CKD?",
-    a: "Yes — creatinine reduction is one of our most consistently documented outcomes. Dr. Joshi's Ayurvedic kidney treatment protocols have helped patients reduce creatinine, slow GFR decline, and delay or avoid dialysis. All results are tracked against lab values throughout treatment.",
+    a: "Yes  -  creatinine reduction is one of our most consistently documented outcomes. Dr. Joshi's Ayurvedic kidney treatment protocols have helped patients reduce creatinine, slow GFR decline, and delay or avoid dialysis. All results are tracked against lab values throughout treatment.",
   },
   {
     q: "Does Dr. Joshi's clinic treat cancer with Ayurveda?",
@@ -15,15 +15,15 @@ const faqs = [
   },
   {
     q: "Can I continue my current allopathic medication?",
-    a: "Yes. We follow an integrative approach — Ayurvedic treatment is complementary, not a replacement. Any reduction in allopathic medication is done gradually and only under the guidance of both Dr. Joshi and your treating physician.",
+    a: "Yes. We follow an integrative approach  -  Ayurvedic treatment is complementary, not a replacement. Any reduction in allopathic medication is done gradually and only under the guidance of both Dr. Joshi and your treating physician.",
   },
   {
     q: "What is Panchakarma and is it safe?",
-    a: "Panchakarma is a clinical detoxification protocol — not a spa therapy. It is used for chronic and deep-rooted conditions and is performed under direct medical supervision at our clinic. It is the most effective Ayurvedic procedure to treat chronic illness and prevent recurrence.",
+    a: "Panchakarma is a clinical detoxification protocol  -  not a spa therapy. It is used for chronic and deep-rooted conditions and is performed under direct medical supervision at our clinic. It is the most effective Ayurvedic procedure to treat chronic illness and prevent recurrence.",
   },
   {
     q: "How long does it take to see results from Ayurvedic treatment?",
-    a: "Most patients see measurable improvements — including lab changes — within 6 to 12 weeks. Complex conditions such as CKD Stage 4 or advanced diabetes may require a longer protocol. Dr. Joshi sets realistic timelines based on your diagnosis and current health status.",
+    a: "Most patients see measurable improvements  -  including lab changes  -  within 6 to 12 weeks. Complex conditions such as CKD Stage 4 or advanced diabetes may require a longer protocol. Dr. Joshi sets realistic timelines based on your diagnosis and current health status.",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function FAQAccordion() {
             </h2>
 
             <p className="text-gray-600 text-lg leading-relaxed mb-10">
-              Still have questions? Speak directly with Dr. Joshi's team and get personalised guidance for your specific condition — kidney disease, diabetes, cancer, or any chronic illness.
+              Still have questions? Speak directly with Dr. Joshi's team and get personalised guidance for your specific condition  -  kidney disease, diabetes, cancer, or any chronic illness.
             </p>
 
             {/* CTA */}

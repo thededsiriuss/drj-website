@@ -66,7 +66,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
             >
-              Dr. Joshi's Holistic Multispeciality Clinic in Mumbai specialises in kidney disease, diabetes, cancer support, and chronic conditions — with personalised Ayurvedic protocols focused on root-cause healing.
+              Dr. Joshi's Holistic Multispeciality Clinic in Mumbai specialises in kidney disease, diabetes, cancer support, and chronic conditions  -  with personalised Ayurvedic protocols focused on root-cause healing.
             </motion.p>
             {/* CTA */}
             <div className="mt-10 flex items-center gap-4">

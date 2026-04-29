@@ -42,7 +42,7 @@ export default function TrustMarquee() {
           </h2>
 
           <p className="mt-8 text-[#5A6A7A] text-[18px] md:text-[20px] max-w-2xl mx-auto leading-relaxed">
-            Dr. Vyankatesh Joshi's personalised Ayurvedic protocols are designed to reduce complications, improve recovery, and deliver measurable clinical outcomes — not just symptom relief.
+            Dr. Vyankatesh Joshi's personalised Ayurvedic protocols are designed to reduce complications, improve recovery, and deliver measurable clinical outcomes  -  not just symptom relief.
           </p>
         </div>
 
