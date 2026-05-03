@@ -7,28 +7,15 @@ import { motion } from "framer-motion";
 
 const treatments = [
   {
-    slug: "kidney-disease",
-    title: "Ayurvedic Kidney Treatment",
-    desc: "Evidence-based creatinine reduction, CKD recovery, and dialysis prevention in Mumbai.",
+    slug: "ckd-kidney-treatment",
+    title: "Chronic Kidney Disease (CKD)",
+    desc: "Integrated nephrology protocol for CKD stages 2-5. Creatinine reduction, GFR stabilisation, and dialysis prevention tracked against your biomarkers.",
     image: "/kidney treatment.avif",
   },
   {
-    slug: "joint-spine",
-    title: "Joint & Spine Care",
-    desc: "Ayurvedic treatment for arthritis, cervical spondylosis, back pain, and joint mobility disorders.",
-    image:
-      "https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=800&auto=format&fit=crop&q=80",
-  },
-  {
-    slug: "diabetes",
-    title: "Ayurvedic Diabetes Treatment",
-    desc: "Clinically proven HbA1c improvement, blood sugar control, and metabolic correction protocols.",
-    image: "/dibetic control.avif",
-  },
-  {
-    slug: "cancer-care",
-    title: "Ayurvedic Cancer Support",
-    desc: "Integrative Rasayana therapy alongside modern oncology  -  natural cancer support in Mumbai.",
+    slug: "cancer-ayurveda",
+    title: "Integrative Cancer Support",
+    desc: "Oncology support coordinated alongside conventional treatment. Reduces side effect burden, supports immune response, and monitors tumour markers throughout.",
     image: "/cancer-treatment.jpg",
   },
 ];
@@ -70,20 +57,20 @@ export default function TreatmentsSlider() {
           <div className="flex items-center gap-2 mb-5">
             <div className="w-6 h-[1px] bg-[#8BC34A]" />
             <span className="text-[11px] uppercase tracking-[0.25em] text-[#8BC34A]">
-              What We Treat
+              Primary Focus Areas
             </span>
           </div>
 
           <h2 className="text-white text-[42px] md:text-[56px] leading-[1.1] font-light tracking-tight">
-            Conditions treated with
+            CKD and cancer —
             <br />
             <span className="text-[#8BC34A] font-normal">
-              clinical precision
+              treated as a priority
             </span>
           </h2>
 
           <p className="mt-6 text-white/60 text-[16px] leading-relaxed max-w-lg">
-            Every patient receives a personalised Ayurvedic protocol  -  clinically designed for measurable recovery in kidney disease, diabetes, cancer, and chronic conditions. Not temporary relief.
+            Our integrated protocol is built around chronic kidney disease and cancer care. Not a general clinic. Two conditions, one coordinated approach.
           </p>
         </div>
 

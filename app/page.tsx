@@ -27,8 +27,6 @@ export const metadata: Metadata = {
 };
 import TrustMarquee from "@/components/sections/TrustMarquee";
 import CircleAbout from "@/components/sections/CircleAbout";
-import Philosophy from "@/components/sections/Philosophy";
-import ScopeOfCare from "@/components/sections/ScopeOfCare";
 import TreatmentsSlider from "@/components/sections/TreatmentsSlider";
 import ProcessSteps from "@/components/sections/ProcessSteps";
 import SuccessStories from "@/components/sections/SuccessStories";
@@ -39,16 +37,35 @@ import FinalCTA from "@/components/sections/FinalCTA";
 export default function HomePage() {
   return (
     <main>
+      {/* Sec 1 — Hero: CKD + cancer, integrated approach */}
       <Hero />
+
+      {/* Sec 2 — How the integrated approach works */}
       <CircleAbout />
-      <TreatmentsSlider />
+
+      {/* Sec 3 — Trust signals + clinical credibility */}
       <TrustMarquee />
-      {/* <ScopeOfCare /> */}
-      <ProcessSteps />
+
+      {/* Sec 4 — CKD + Cancer: 2 focus cards */}
+      <TreatmentsSlider />
+
+      {/* Sec 5 — Patient testimonials */}
       <SuccessStories />
+
+      {/* Sec 6 — Stats / numbers (client data pending) */}
+      {/* TODO: Replace TrustMarquee stats with real data from client team */}
+
+      {/* Sec 7 — Treatment protocol: nephrology + oncology */}
+      <ProcessSteps />
+
+      {/* Sec 9 — Conventional Method vs Our Method */}
       <ComparisonTable />
+
+      {/* Sec 10 — Health portal / biomarker tracking */}
+      {/* TODO: Add HealthPortal section once client confirms portal feature */}
+
       <FinalCTA />
-      <Philosophy />
+
       <FAQAccordion />
     </main>
   );

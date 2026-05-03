@@ -13,23 +13,23 @@ type Step = {
 const steps: Step[] = [
   {
     number: "01",
-    title: "Thorough Diagnosis",
-    desc: "Complete Nadi Pariksha, pulse diagnosis, and lab-based evaluation before any protocol begins.",
+    title: "Clinical Assessment",
+    desc: "Full biomarker panel including kidney function, inflammatory markers, and tumour indicators. Nephrologist and oncology review before any protocol begins.",
   },
   {
     number: "02",
-    title: "Lifestyle & Diet Protocol",
-    desc: "Tailored dietary corrections, lifestyle modifications, and herbal prescription based on your prakriti and condition.",
+    title: "Integrated Protocol Design",
+    desc: "A coordinated treatment plan built across nephrology and oncology support. Every intervention is reviewed against your existing medications and lab results.",
   },
   {
     number: "03",
-    title: "Clinical Ayurvedic Treatment",
-    desc: "Supervised Ayurvedic therapy including herbs, Panchakarma, and ongoing lab-monitored recovery.",
+    title: "Treatment & Lab Monitoring",
+    desc: "Active treatment with regular lab reviews at defined intervals. If markers shift, the protocol adapts. Not a fixed plan — a responsive one.",
   },
   {
     number: "04",
-    title: "Panchakarma & Rasayana",
-    desc: "Deep detox through clinical Panchakarma followed by Rasayana therapy for sustained long-term healing.",
+    title: "Long-term Recovery Plan",
+    desc: "Discharge protocol built on your stabilised biomarkers, with a clear maintenance schedule and defined thresholds for follow-up.",
   },
 ];
 
@@ -51,15 +51,15 @@ export default function ProcessSteps() {
             <div className="flex items-center gap-3 mb-6">
               <Leaf size={16} className="text-[#8BC34A]" />
               <span className="text-sm uppercase tracking-[0.3em] text-white/60">
-                4 SIMPLE STEPS
+                Our Protocol
               </span>
             </div>
 
             <h2 className="text-white text-[40px] md:text-[56px] lg:text-[64px] leading-[1.1] font-light">
-              A clear path to healing,
+              From diagnosis to recovery —
               <br />
               <span className="text-[#8BC34A]">
-                step by step recovery
+                one integrated path
               </span>
             </h2>
 

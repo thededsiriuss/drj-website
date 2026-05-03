@@ -33,7 +33,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
             >
-              Clinical Ayurveda • Mumbai • Treating Since 2004
+              Integrated Care · Mumbai · CKD & Cancer
             </motion.p>
             {/* Heading */}
             <motion.h1
@@ -49,15 +49,15 @@ export default function Hero() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
             >
-              Ayurvedic healing
+              Treating CKD and cancer
               <br />
-              that goes beyond
+              with an integrated
               <br />
               <span
                 className="italic text-[#8BC34A]"
                 style={{ fontFamily: "Georgia, serif" }}
               >
-                managing symptoms
+                approach
               </span>
             </motion.h1>
             {/* Subtext */}
@@ -66,7 +66,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
             >
-              Dr. Joshi's Holistic Multispeciality Clinic in Mumbai specialises in kidney disease, diabetes, cancer support, and chronic conditions  -  with personalised Ayurvedic protocols focused on root-cause healing.
+              Dr. Vyankatesh Joshi's clinic brings nephrology, oncology support, and integrative medicine into a single coordinated protocol — tracked against your biomarkers from day one.
             </motion.p>
             {/* CTA */}
             <div className="mt-10 flex items-center gap-4">

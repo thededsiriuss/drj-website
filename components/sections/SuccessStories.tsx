@@ -8,35 +8,35 @@ import { ArrowRight, Leaf } from "lucide-react";
 const stories = [
   {
     type: "quote",
-    condition: "CKD KIDNEY DISEASE",
+    condition: "CKD — STAGE 3",
     quote:
-      "Creatinine went from 4.1 to 1.8 in four months. My nephrologist was stunned. Dr. Joshi's Ayurvedic protocol did what three years of conventional management couldn't.",
+      "Creatinine came down from 4.1 to 1.8 in four months. My nephrologist had no explanation for it. Dr. Joshi's protocol did what three years of management couldn't.",
     name: "Sanjay Das",
     location: "Mumbai",
-    sessions: "CKD Stage 3 • Ayurvedic Kidney Treatment",
+    sessions: "CKD Stage 3 • Kidney Treatment Protocol",
   },
   {
     type: "photo",
-    condition: "JOINT & SPINE CARE",
-    name: "Shaileja Patil",
-    location: "Mumbai",
+    condition: "CKD — STAGE 4",
+    name: "Priya Nair",
+    location: "Pune",
     image:
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=520",
   },
   {
     type: "quote",
-    condition: "TYPE 2 DIABETES",
+    condition: "CANCER SUPPORT",
     quote:
-      "HbA1c dropped from 9.8 to 6.2 in six months. Reduced insulin under Dr. Joshi's supervision. No crash. Just real, consistent recovery with Ayurvedic treatment.",
-    name: "Ramesh K.",
+      "I was exhausted from chemo. Within weeks of starting the integrative protocol, my energy came back. The side effects became manageable. It made all the difference.",
+    name: "Ramesh Kulkarni",
     location: "Nashik",
-    sessions: "Ayurvedic Diabetes Protocol • 8 Sessions",
+    sessions: "Integrative Oncology Support • 12 Sessions",
   },
   {
     type: "photo",
-    condition: "CANCER SUPPORT",
-    name: "Lakshman Sawant",
-    location: "Mumbai",
+    condition: "CKD — STAGE 2",
+    name: "Anita Sharma",
+    location: "Thane",
     image:
       "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=520",
   },
@@ -70,7 +70,7 @@ export default function SuccessStories() {
               className="italic text-[#8BC34A]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Real lives transformed
+              Tracked in labs.
             </span>
           </h2>
         </FadeIn>

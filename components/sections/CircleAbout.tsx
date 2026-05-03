@@ -53,7 +53,7 @@ export default function AboutSection() {
 
               {/* Eyebrow */}
               <p className="text-xs uppercase tracking-[0.28em] text-[#8BC34A] font-medium">
-                About Our Practice
+                The Approach
               </p>
 
               {/* Heading */}
@@ -65,16 +65,16 @@ export default function AboutSection() {
                 font-light
                 text-[#0a1628]
               ">
-                Where tradition meets
+                An integrated approach
                 <br />
                 <span className="italic text-[#8BC34A]" style={{ fontFamily: "Georgia, serif" }}>
-                  clinical precision
+                  not a fragmented one
                 </span>
               </h2>
 
               {/* Paragraph */}
               <p className="mt-6 text-[#5f6470] leading-relaxed text-[17px]">
-                With over 35 years of clinical experience, Dr. Vyankatesh Joshi’s approach to Ayurveda goes beyond symptom management  -  focusing on restoring balance, strengthening the body, and enabling long-term recovery through personalised protocols at our Holistic Multispeciality Clinic across Mumbai, Pune, Nashik, and Thane.
+                Most CKD and cancer patients are seen by multiple specialists who don’t share a protocol. Dr. Joshi’s clinic coordinates nephrology, oncology support, and integrative medicine within a single plan — so every intervention is informed by your full biomarker picture, and nothing is treated in isolation.
               </p>
 
               {/* PREMIUM DIVIDER */}
@@ -84,8 +84,8 @@ export default function AboutSection() {
               <div className="mt-10 space-y-6">
 
                 {[
-                  "Certified Ayurvedic Expertise (BAMS + MD)",
-                  "10,000+ Patients Treated Successfully",
+                  "Integrated nephrology and oncology support",
+                  "Biomarker-tracked from diagnosis through recovery",
                   "5 Clinic Branches Across Maharashtra",
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-4">

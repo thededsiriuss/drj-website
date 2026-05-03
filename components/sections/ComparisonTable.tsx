@@ -4,19 +4,19 @@ import { motion } from "framer-motion";
 import { Leaf, Check, X } from "lucide-react";
 
 const problems = [
-  "Symptom-focused treatment",
-  "Temporary relief only",
-  "Side effects & dependency",
-  "No personalised approach",
-  "Ignores root cause",
+  "Each organ treated in isolation",
+  "Symptom management as the goal",
+  "Multiple specialists, no shared protocol",
+  "Reactive to lab deterioration",
+  "Lifetime medication dependency",
 ];
 
 const solutions = [
-  "Root-cause healing approach",
-  "Long-term sustainable recovery",
-  "100% natural, no side effects",
-  "Fully personalised protocols",
-  "Panchakarma & Rasayana therapies included",
+  "Whole-body integrated treatment plan",
+  "Root cause and biomarker-driven recovery",
+  "Single coordinated protocol across disciplines",
+  "Proactive monitoring with adaptive response",
+  "Goal: measurable recovery, not indefinite management",
 ];
 
 export default function ComparisonSection() {
@@ -30,20 +30,20 @@ export default function ComparisonSection() {
           <div className="flex justify-center items-center gap-2 mb-5">
             <Leaf size={16} className="text-[#8BC34A]" />
             <span className="text-xs uppercase tracking-[0.3em] text-gray-500">
-              Why Ayurveda
+              Treatment Method
             </span>
           </div>
 
           <h2 className="text-[36px] md:text-[52px] font-light text-[#0a1628] leading-tight">
-            A smarter way to heal,
+            Conventional method
             <br />
             <span className="text-[#8BC34A]">
-              not just treat symptoms
+              versus ours
             </span>
           </h2>
 
           <p className="text-gray-500 mt-6 max-w-2xl mx-auto">
-            Most allopathic treatments manage symptoms. Dr. Joshi's Ayurvedic treatment in Mumbai focuses on eliminating the root cause  -  for long-term healing, not lifetime dependency.
+            Standard care manages conditions. Our integrated protocol is designed to achieve measurable improvement — tracked at every stage against your biomarkers.
           </p>
         </div>
 
@@ -64,11 +64,11 @@ export default function ComparisonSection() {
             "
           >
             <h3 className="text-[26px] font-semibold text-[#0a1628] mb-4">
-              Conventional Medicine
+              Conventional Method
             </h3>
 
             <p className="text-gray-500 mb-8">
-              Focused on managing symptoms rather than addressing the root cause.
+              Treats conditions as isolated problems to manage indefinitely.
             </p>
 
             <div className="space-y-4">
@@ -100,11 +100,11 @@ export default function ComparisonSection() {
             "
           >
             <h3 className="text-[26px] font-semibold text-[#0a1628] mb-4">
-              Dr. Joshi’s Ayurveda
+              Dr. Joshi’s Method
             </h3>
 
             <p className="text-gray-600 mb-8">
-              Designed for long-term healing with personalized, root-cause focused care.
+              Designed for measurable recovery, not indefinite management.
             </p>
 
             <div className="space-y-4">
@@ -127,7 +127,7 @@ export default function ComparisonSection() {
         {/* CTA */}
         <div className="mt-16 text-center">
           <p className="text-gray-500 mb-6 text-lg">
-            Experience the difference  -  personalised Ayurvedic treatment at Dr. Joshi's Holistic Multispeciality Clinic
+            Experience the difference at Dr. Joshi's integrated multispeciality clinic — Mumbai, Pune, Nashik, and Thane.
           </p>
 
           <a
